@@ -181,7 +181,7 @@ I like problems that cross the whole loop, from turning raw audio, video and sen
 | [**Backtrack**](https://github.com/DanishNadar/Backtrack) | Backtrack—A Ragebaiter's Guide to the Void | `GDScript` | 2026-10-24 |
 | [**AILA_Avatar**](https://github.com/DanishNadar/AILA_Avatar) · [demo](https://aila-avatar.vercel.app) | Voice role-play leadership coach with barge-in | `JavaScript` | 2026-09-29 |
 
-_Auto-updated 2026-11-28 by GitHub Actions · forks, archives and coursework stubs are filtered out_
+_Auto-updated 2026-11-29 by GitHub Actions · forks, archives and coursework stubs are filtered out_
 <!-- RECENT:END -->
 
 ---
