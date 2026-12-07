@@ -164,7 +164,7 @@ I like problems that cross the whole loop, from turning raw audio, video and sen
 ## Live Engineering Signal
 
 <!-- INSIGHT:START -->
-<a href="https://github.com/DanishNadar/observ-e"><img src="assets/live/insight.svg" width="100%" alt="Design decision of the week: Decouple control rate from inference rate. In OBSERV-E, a Kalman projector publishes gimbal targets at 100–300 Hz while detection runs at camera speed."/></a>
+<a href="https://github.com/DanishNadar/observ-e"><img src="assets/live/insight.svg" width="100%" alt="Design decision of the week: Speak on change, not on a timer. OBSERV-E's speech planner talks when the scene changes (a new obstacle, a clear path, a lost track) instead of every few seconds."/></a>
 <!-- INSIGHT:END -->
 
 <img src="assets/live/contributions.svg" width="100%" alt="Contribution activity over the last 12 months, colored blue by intensity with the top 5% of days in red.">
@@ -181,7 +181,7 @@ I like problems that cross the whole loop, from turning raw audio, video and sen
 | [**Backtrack**](https://github.com/DanishNadar/Backtrack) | Backtrack—A Ragebaiter's Guide to the Void | `GDScript` | 2026-10-24 |
 | [**AILA_Avatar**](https://github.com/DanishNadar/AILA_Avatar) · [demo](https://aila-avatar.vercel.app) | Voice role-play leadership coach with barge-in | `JavaScript` | 2026-09-29 |
 
-_Auto-updated 2026-12-06 by GitHub Actions · forks, archives and coursework stubs are filtered out_
+_Auto-updated 2026-12-07 by GitHub Actions · forks, archives and coursework stubs are filtered out_
 <!-- RECENT:END -->
 
 ---
