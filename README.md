@@ -164,7 +164,7 @@ I like problems that cross the whole loop, from turning raw audio, video and sen
 ## Live Engineering Signal
 
 <!-- INSIGHT:START -->
-<a href="https://github.com/DanishNadar/CampGrids"><img src="assets/live/insight.svg" width="100%" alt="Design decision of the week: Deactivate instead of deleting. CampGrids upserts on (belt, column) and deactivates missing cells, so a re-import never wipes the selections teachers saved."/></a>
+<a href="https://github.com/DanishNadar/CampGrids"><img src="assets/live/insight.svg" width="100%" alt="Design decision of the week: Enforce invariants twice. A CampGrids class must cover an unbroken run of belts. The UI enforces it, and so does the database function that saves the class."/></a>
 <!-- INSIGHT:END -->
 
 <img src="assets/live/contributions.svg" width="100%" alt="Contribution activity over the last 12 months, colored blue by intensity with the top 5% of days in red.">
@@ -174,14 +174,14 @@ I like problems that cross the whole loop, from turning raw audio, video and sen
 <!-- RECENT:START -->
 | Repository | What it is | Language | Last push |
 |:--|:--|:--|:--|
-| [**YOR**](https://github.com/DanishNadar/YOR) | YOR — Your Only Reconstruction | `Python` | 2026-12-19 |
+| [**YOR**](https://github.com/DanishNadar/YOR) | YOR — Your Only Reconstruction | `Python` | 2026-12-21 |
 | [**TBI**](https://github.com/DanishNadar/TBI) | DS 451 Final Project | `Python` | 2026-11-30 |
 | [**Ember**](https://github.com/DanishNadar/Ember) | Project: Ember | `Python` | 2026-11-15 |
 | [**DanishPortfolio**](https://github.com/DanishNadar/DanishPortfolio) · [demo](https://www.danishnadar.com) | Source for danishnadar.com | `TypeScript` | 2026-11-10 |
 | [**LEAD-AI**](https://github.com/DanishNadar/LEAD-AI) · [demo](https://lead-ai-eight.vercel.app) | Auditable leadership-outcome reporting (Next.js, Neon Postgres) | `TypeScript` | 2026-11-03 |
 | [**Backtrack**](https://github.com/DanishNadar/Backtrack) | Backtrack—A Ragebaiter's Guide to the Void | `GDScript` | 2026-10-24 |
 
-_Auto-updated 2026-12-20 by GitHub Actions · forks, archives and coursework stubs are filtered out_
+_Auto-updated 2026-12-21 by GitHub Actions · forks, archives and coursework stubs are filtered out_
 <!-- RECENT:END -->
 
 ---
