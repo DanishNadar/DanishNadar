@@ -164,7 +164,7 @@ I like problems that cross the whole loop, from turning raw audio, video and sen
 ## Live Engineering Signal
 
 <!-- INSIGHT:START -->
-<a href="https://github.com/DanishNadar/CampGrids"><img src="assets/live/insight.svg" width="100%" alt="Design decision of the week: Enforce invariants twice. A CampGrids class must cover an unbroken run of belts. The UI enforces it, and so does the database function that saves the class."/></a>
+<a href="https://github.com/DanishNadar/CampGrids"><img src="assets/live/insight.svg" width="100%" alt="Design decision of the week: Never authorize from an analytics store. Redshift does not enforce unique or foreign-key constraints, so CampGrids' AWS design keeps sign-in and authorization in RDS."/></a>
 <!-- INSIGHT:END -->
 
 <img src="assets/live/contributions.svg" width="100%" alt="Contribution activity over the last 12 months, colored blue by intensity with the top 5% of days in red.">
@@ -181,7 +181,7 @@ I like problems that cross the whole loop, from turning raw audio, video and sen
 | [**LEAD-AI**](https://github.com/DanishNadar/LEAD-AI) · [demo](https://lead-ai-eight.vercel.app) | Auditable leadership-outcome reporting (Next.js, Neon Postgres) | `TypeScript` | 2026-11-03 |
 | [**Backtrack**](https://github.com/DanishNadar/Backtrack) | Backtrack—A Ragebaiter's Guide to the Void | `GDScript` | 2026-10-24 |
 
-_Auto-updated 2026-12-27 by GitHub Actions · forks, archives and coursework stubs are filtered out_
+_Auto-updated 2026-12-28 by GitHub Actions · forks, archives and coursework stubs are filtered out_
 <!-- RECENT:END -->
 
 ---
